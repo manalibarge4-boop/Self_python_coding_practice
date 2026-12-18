@@ -11,5 +11,5 @@ class Student:
 s1 = Student(80)
 print(s1.get_marks())
 
-s1.set_marks(120)
+s1.set_marks(90)
 print(s1.get_marks())

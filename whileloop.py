@@ -41,3 +41,21 @@ seat_num = 1
 while seat_num <= n:
     print(seat_num)
     seat_num += 1
+
+"""
+Return a list containing numbers from 1 to n.
+n = 5 → [1, 2, 3, 4, 5]
+n = 3 → [1, 2, 3]
+n = 1 → [1]
+"""   
+def print_numbers(n):
+    numbers = []
+    i = 1
+    while i <= n:
+        numbers.append(i)
+        i = i + 1
+    return numbers    
+
+
+            
+

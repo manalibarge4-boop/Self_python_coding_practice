@@ -123,5 +123,3 @@ def even_generator2(limit):
 for num in even_generator2(10):
     print(num) #prints 2 4 6 8 10 because the function yields even numbers upto limit and the for loop iterates the generator function to print each even number.
 
-#Recursive Function
-#Create a Recursive function to calculate the factorial of a number.

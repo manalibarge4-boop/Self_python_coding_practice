@@ -69,13 +69,4 @@ try:
 except FailError as e:
     print(e)
 
-class FailError(Exception):
-    pass
-marks = 25
-try:
-    if marks < 40:
-        raise FailError("Student is Failed")
-    else:
-        print("Student is pass")
-except FailError as e:
-    print(e)
+
